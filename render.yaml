@@ -1,1 +1,9 @@
-
+services:
+  - type: web
+    name: reply
+    env: node
+    plan: free
+    branch: main
+    buildCommand: npm install && npm run build
+    startCommand: npm run start
+    autoDeploy: true
